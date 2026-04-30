@@ -1,8 +1,10 @@
-import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
-import LogoutButton from "./logout-button";
-import DashboardClient from "./dashboard-client";
 import type { Trade } from "@/lib/types";
+import { redirect } from "next/navigation";
+import DashboardClient from "./dashboard-client";
+import LiveTicker from "./live-ticker";
+import LogoutButton from "./logout-button";
+import NavBar from "./nav-bar";
 
 export default async function DashboardPage() {
   const supabase = await createClient();
@@ -39,6 +41,9 @@ export default async function DashboardPage() {
           </div>
         </div>
       </div>
+
+      <LiveTicker />
+      <NavBar />
 
       <DashboardClient trades={tradesList} />
 

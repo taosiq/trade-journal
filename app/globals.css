@@ -91,11 +91,9 @@ body {
     inset 0 1px 0 rgba(255, 255, 255, 0.04);
 }
 
-.ticker-tape {
-  font-family: var(--font-mono);
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  font-size: 0.7rem;
+.ticker-large {
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
 }
 
 @keyframes shimmer {
@@ -110,4 +108,20 @@ body {
 
 .live-dot {
   animation: shimmer 2s ease-in-out infinite;
+}
+@keyframes ticker {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ticker {
+  animation: ticker 60s linear infinite;
+}
+
+.animate-ticker:hover {
+  animation-play-state: paused;
 }

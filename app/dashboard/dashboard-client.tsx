@@ -1,11 +1,11 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import type { Trade, TradeType } from "@/lib/types";
 import Link from "next/link";
+import { useMemo, useState } from "react";
+import AIInsights from "./ai-insights";
 import Charts from "./charts";
 import TradesList from "./trades-list";
-import AIInsights from "./ai-insights";
-import type { Trade, TradeType } from "@/lib/types";
 
 type Filter = "all" | TradeType;
 
