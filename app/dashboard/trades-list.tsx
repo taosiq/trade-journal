@@ -61,7 +61,7 @@ export default function TradesList({ trades }: { trades: Trade[] }) {
               Delete this trade?
             </h3>
             <p className="text-foreground/60 mb-6 text-sm">
-              You're about to delete{" "}
+              You&apos;re about to delete{" "}
               <span className="font-mono text-gold">
                 {confirmDelete.symbol}
               </span>{" "}

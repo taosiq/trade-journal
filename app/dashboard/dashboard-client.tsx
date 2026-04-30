@@ -4,6 +4,7 @@ import { useState, useMemo } from "react";
 import Link from "next/link";
 import Charts from "./charts";
 import TradesList from "./trades-list";
+import AIInsights from "./ai-insights";
 import type { Trade, TradeType } from "@/lib/types";
 
 type Filter = "all" | TradeType;
@@ -204,6 +205,7 @@ export default function DashboardClient({ trades }: { trades: Trade[] }) {
           </div>
         ) : (
           <>
+            <AIInsights trades={filtered} />
             <Charts trades={filtered} />
             <TradesList trades={filtered} />
           </>
